@@ -1,0 +1,32 @@
+name: timetable
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP 요청/응답을 위한 패키지
+  http: ^1.2.2
+  
+  # 로컬 저장소를 위한 패키지
+  shared_preferences: ^2.2.2
+
+  # iOS 스타일 아이콘
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - config.json
+
